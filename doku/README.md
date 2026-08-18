@@ -9,6 +9,7 @@ Gesammelte Erkenntnisse zum Projekt, in der Reihenfolge, in der sie entstanden s
 | [03-vorbild-m24-panther.md](03-vorbild-m24-panther.md) | M24-Vorbilddaten, Größenvergleich zum Panther, Filmhintergrund |
 | [04-laufwerk-1zu11.md](04-laufwerk-1zu11.md) | Durchgerechnetes Laufwerk: Koordinaten, Kettenumlauf, Druckteil-Specs |
 | [05-quellen.md](05-quellen.md) | Quellen, getrennt nach belegt und angenommen |
+| [06-antrieb-elektronik.md](06-antrieb-elektronik.md) | Gewicht, Zugkraftbedarf, Motoren, Akku, Zweiganggetriebe, Turm, Funk und Failsafe |
 
 ## Konventionen
 
@@ -24,4 +25,5 @@ Gesammelte Erkenntnisse zum Projekt, in der Reihenfolge, in der sie entstanden s
 python3 doku/scripts/kettenglied_analyse.py   # lädt 57518 aus der LDraw-Bibliothek und vermisst es
 python3 doku/scripts/laufwerk.py              # Layout + Kettenumlauf
 python3 doku/scripts/laufwerk_svg.py          # erzeugt assets/laufwerk_m24_1zu11.svg
+python3 doku/scripts/antrieb.py               # Gewicht, Zugkraft, Fahrleistung, Strombudget
 ```
