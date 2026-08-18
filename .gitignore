@@ -1,0 +1,9 @@
+.DS_Store
+.idea/
+__pycache__/
+*.pyc
+
+# Druck-Artefakte
+*.gcode
+*.3mf
+out/
